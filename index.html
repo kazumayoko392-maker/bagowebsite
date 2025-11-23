@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>သမိုင်းဝင် ဟံသာဝတီ (ပဲခူး)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Padauk', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #4a3b32; /* Dark Brown */
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav .nav-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            color: #d4af37; /* Gold */
+            font-weight: bold;
+            font-size: 1.5rem;
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            /* Placeholder image used - replace URL with a real photo of Bago */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Shwemawdaw_Paya_-_Bago%2C_Myanmar_-_03_%2830842930492%29.jpg/1200px-Shwemawdaw_Paya_-_Bago%2C_Myanmar_-_03_%2830842930492%29.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            color: #d4af37;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Container & Titles */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: #4a3b32;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50%;
+            height: 3px;
+            background-color: #d4af37;
+            margin: 10px auto 0;
+        }
+
+        /* Grid Layout */
+        .pagoda-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Card Design */
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            color: #8b4513; /* SaddleBrown */
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        /* Button Design */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #d4af37;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #b89628;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #ddd;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">BAGO TRAVEL</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>သမိုင်းဝင် ဟံသာဝတီ'</h2>
+        <p>ရှေးဟောင်းအမွေအနှစ်များနှင့် ဗုဒ္ဓသာသနာ ထွန်းကားရာ ပဲခူးမြို့သို့ ဖိတ်ခေါ်ပါသည်"</p>
+    </section>
+
+    <div id="pagodas" class="container">
+        <div style="text-align: center;">
+            <h2 class="section-title">တန်ခိုးကြီးဘုရားများ</h2>
+        </div>
+
+        <div class="pagoda-grid">
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Shwemawdaw_Paya_-_Bago%2C_Myanmar_-_03_%2830842930492%29.jpg/640px-Shwemawdaw_Paya_-_Bago%2C_Myanmar_-_03_%2830842930492%29.jpg" alt="Shwemawdaw">
+                <div class="card-content">
+                    <h3 class="card-title">ရွှေမောဓောဘုရား</h3>
+                    <p>မြန်မာနိုင်ငံတွင် ဉာဏ်တော်အမြင့်ဆုံးစေတီတော်ဖြစ်ပြီး ပဲခူးမြို့၏ ကျက်သရေဆောင် ဘုရားဖြစ်သည်။ ရွှေတိဂုံစေတီတော်ထက် ဉာဏ်တော်ပိုမိုမြင့်မားသည်။</p>
+                    <a href="shewmawdaw.html" class="btn">အသေးစိတ်ဖတ်ရန်</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Shwethalyaung_Buddha%2C_Bago%2C_Myanmar.jpg/640px-Shwethalyaung_Buddha%2C_Bago%2C_Myanmar.jpg" alt="Shwethalyaung">
+                <div class="card-content">
+                    <h3 class="card-title">ရွှေသာလျောင်းဘုရား</h3>
+                    <p>ကမ္ဘာကျော် လျောင်းတော်မူဘုရားကြီးတစ်ဆူဖြစ်သည်။ ရှေးဟောင်းလက်ရာအနုပညာမြောက်မှုကြောင့် နိုင်ငံခြားသားခရီးသွားများ အထူးစိတ်ဝင်စားကြသည်။</p>
+                    <a href="#" class="btn">အသေးစိတ်ဖတ်ရန်</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kyaik_Pun_Paya.jpg/640px-Kyaik_Pun_Paya.jpg" alt="Kyaik Pun">
+                <div class="card-content">
+                    <h3 class="card-title">ကျိုက်ပွန်ဘုရား</h3>
+                    <p>အရပ်လေးမျက်နှာသို့ မျက်နှာမူထားသော ထိုင်တော်မူ ဘုရားလေးဆူဖြစ်သည်။ ဓမ္မစေတီမင်းကောင်းမှုတော်ဖြစ်ပြီး ထူးခြားသော ဗိသုကာလက်ရာရှိသည်။</p>
+                    <a href="#" class="btn">အသေးစိတ်ဖတ်ရန်</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Mahazedi_Paya_-_Bago%2C_Myanmar_-_04_%2831536787882%29.jpg/640px-Mahazedi_Paya_-_Bago%2C_Myanmar_-_04_%2831536787882%29.jpg" alt="Mahazedi">
+                <div class="card-content">
+                    <h3 class="card-title">မဟာစေတီ</h3>
+                    <p>ဘုရင့်နောင်မင်းတရားကြီး တည်ထားကိုးကွယ်ခဲ့သော စေတီတော်ဖြစ်သည်။ စေတီတော်အထက်မှနေ၍ ပဲခူးမြို့၏ ရှုခင်းများကို ကြည့်ရှုနိုင်သည်။</p>
+                    <a href="#" class="btn">အသေးစိတ်ဖတ်ရန်</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Kanbawzathadi_Palace.jpg/640px-Kanbawzathadi_Palace.jpg" alt="Kanbawzathadi">
+                <div class="card-content">
+                    <h3 class="card-title">ကမ္ဘောဇသာဒီ နန်းတော်</h3>
+                    <p>ဒုတိယမြန်မာနိုင်ငံတော်ကို တည်ထောင်ခဲ့သော ဘုရင့်နောင်မင်းတရားကြီး၏ နန်းတော်ရာဖြစ်သည်။ ရွှေရောင်ဝင်းလက်နေသော နန်းဆောင်များရှိသည်။</p>
+                    <a href="#" class="btn">အသေးစိတ်ဖတ်ရန်</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact">
+        <p>© 2025 Bago Travel Guide. All rights reserved.</p>
+        <p>ပဲခူးမြို့ ခရီးသွားလမ်းညွှန်ှ Website</p>
+dy>
+</html>    </footer>
+
+</bo
